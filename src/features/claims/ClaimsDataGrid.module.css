@@ -1,0 +1,68 @@
+.clickableRow {
+  cursor: pointer;
+}
+
+.clickableRow:hover td {
+  background: rgba(250, 251, 252, 0.8);
+}
+
+.focusableRow:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: -2px;
+}
+
+.focusableRow:focus-visible td {
+  background: rgba(237, 233, 254, 0.35);
+}
+
+.loading,
+.error,
+.empty {
+  padding: 48px 38px;
+  text-align: center;
+  color: var(--color-text-secondary);
+}
+
+.error {
+  color: var(--color-danger);
+}
+
+.retryBtn {
+  margin-top: 12px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  background: var(--color-primary);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.skeletonRow td {
+  padding: 18px 38px;
+}
+
+.skeletonBar {
+  height: 14px;
+  border-radius: 4px;
+  background: linear-gradient(
+    90deg,
+    var(--color-border) 25%,
+    #f5f5f5 50%,
+    var(--color-border) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.2s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.actionsHeader {
+  width: 120px;
+}

@@ -1,0 +1,264 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  width: var(--sidebar-width);
+  min-height: 100vh;
+  background: var(--color-bg-sidebar);
+  box-shadow: var(--shadow-sidebar);
+  flex-shrink: 0;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 36px 28px 40px;
+}
+
+.logoIcon {
+  width: 37px;
+  height: 37px;
+  color: var(--color-text-primary);
+}
+
+.logoText {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.logoTitle {
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+}
+
+.logoVersion {
+  font-size: 10px;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  letter-spacing: -0.03em;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 0 28px;
+  flex: 1;
+}
+
+.navItem {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 11px 11px 11px 14px;
+  border-radius: var(--radius-nav);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text-nav);
+  transition: background 0.15s, color 0.15s;
+}
+
+.navItem:hover:not(.navItemActive) {
+  background: var(--color-bg-page);
+}
+
+.navItemActive {
+  composes: navItem;
+  background: var(--color-primary);
+  color: var(--color-text-nav-active);
+}
+
+.navIcon {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.navLabel {
+  flex: 1;
+}
+
+.navChevron {
+  width: 16px;
+  height: 16px;
+  opacity: 0.7;
+}
+
+.bottom {
+  padding: 0 28px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.proCard {
+  position: relative;
+  overflow: hidden;
+  padding: 24px 20px;
+  border-radius: var(--radius-card);
+  background: linear-gradient(
+    135deg,
+    var(--color-primary-gradient-start) 0%,
+    var(--color-primary-gradient-end) 100%
+  );
+  color: #ffffff;
+}
+
+.proCard::before {
+  content: '';
+  position: absolute;
+  top: -20px;
+  right: -20px;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.proTitle {
+  position: relative;
+  margin-bottom: 16px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.proButton {
+  position: relative;
+  width: 100%;
+  padding: 10px 16px;
+  border-radius: var(--radius-button);
+  background: #ffffff;
+  color: var(--color-primary);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+}
+
+.avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.profileInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.profileName {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text-primary);
+}
+
+.profileRole {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--color-text-secondary);
+}
+
+.profileChevron {
+  width: 20px;
+  height: 20px;
+  color: var(--color-text-muted);
+}
+
+.profileButton {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 8px 0;
+  text-align: left;
+}
+
+.roleMenu {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 0;
+  right: 0;
+  background: var(--color-bg-card);
+  border-radius: 12px;
+  box-shadow: var(--shadow-card);
+  padding: 8px;
+  z-index: 10;
+}
+
+.profileWrap {
+  position: relative;
+}
+
+.roleOption {
+  display: block;
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  text-align: left;
+  color: var(--color-text-primary);
+}
+
+.roleOption:hover {
+  background: var(--color-bg-page);
+}
+
+.roleOptionActive {
+  composes: roleOption;
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+@media (max-width: 1280px) {
+  .sidebar {
+    width: var(--icon-rail-width);
+  }
+
+  .logoText,
+  .navLabel,
+  .navChevron,
+  .proCard,
+  .profileInfo,
+  .profileChevron {
+    display: none;
+  }
+
+  .logo {
+    justify-content: center;
+    padding: 24px 12px;
+  }
+
+  .nav {
+    padding: 0 12px;
+    align-items: center;
+  }
+
+  .navItem {
+    justify-content: center;
+    padding: 12px;
+  }
+
+  .bottom {
+    padding: 0 12px 20px;
+    align-items: center;
+  }
+}

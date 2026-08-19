@@ -1,0 +1,51 @@
+:root {
+  --color-primary: #5932ea;
+  --color-primary-light: #ede9fe;
+  --color-primary-gradient-start: #5932ea;
+  --color-primary-gradient-end: #e040fb;
+
+  --color-bg-page: #fafbfc;
+  --color-bg-card: #ffffff;
+  --color-bg-sidebar: #ffffff;
+
+  --color-text-primary: #000000;
+  --color-text-secondary: #9197b3;
+  --color-text-muted: #b5b7c0;
+  --color-text-nav: #9197b3;
+  --color-text-nav-active: #ffffff;
+
+  --color-success: #00ac4f;
+  --color-success-bg: rgba(22, 192, 152, 0.38);
+  --color-success-text: #008767;
+
+  --color-danger: #df0404;
+  --color-danger-bg: #ffc5c5;
+  --color-danger-text: #df0404;
+
+  --color-warning-bg: #fff4de;
+  --color-warning-text: #d99000;
+
+  --color-neutral-bg: #f2f2f2;
+  --color-neutral-text: #595959;
+
+  --color-border: #eeeeee;
+  --color-border-light: #f0f0f0;
+
+  --radius-card: 20px;
+  --radius-input: 10px;
+  --radius-pill: 4px;
+  --radius-nav: 8px;
+  --radius-button: 20px;
+
+  --shadow-card: 0 10px 60px rgba(226, 236, 249, 0.5);
+  --shadow-sidebar: 0 4px 4px rgba(0, 0, 0, 0.05);
+
+  --font-family: 'Poppins', sans-serif;
+
+  --sidebar-width: 306px;
+  --icon-rail-width: 90px;
+  --header-height: 86px;
+
+  --spacing-page: 38px;
+  --spacing-card: 24px;
+}

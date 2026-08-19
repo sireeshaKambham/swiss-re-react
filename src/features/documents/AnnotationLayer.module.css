@@ -1,0 +1,63 @@
+.layer {
+  position: absolute;
+  inset: 0;
+  cursor: crosshair;
+}
+
+.layerDisabled {
+  composes: layer;
+  pointer-events: none;
+  cursor: default;
+}
+
+.pin {
+  position: absolute;
+  transform: translate(-50%, -100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 180px;
+}
+
+.marker {
+  width: 22px;
+  height: 22px;
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+  background: var(--color-primary);
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 8px rgba(89, 50, 234, 0.35);
+}
+
+.tooltip {
+  margin-top: 6px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: var(--shadow-card);
+  font-size: 11px;
+  line-height: 1.4;
+  color: var(--color-text-primary);
+  text-align: left;
+}
+
+.author {
+  display: block;
+  margin-top: 4px;
+  font-size: 10px;
+  color: var(--color-text-secondary);
+}
+
+.hint {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(89, 50, 234, 0.92);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 500;
+  pointer-events: none;
+}
